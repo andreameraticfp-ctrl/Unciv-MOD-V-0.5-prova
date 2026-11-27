@@ -14,7 +14,7 @@ M=Path('core/src/com/unciv/logic/map/mapunit/movement/UnitMovement.kt')
 C=Path('core/src/com/unciv/logic/map/mapunit/movement/MovementCost.kt')
 P=Path('core/src/com/unciv/logic/map/MapPathing.kt')
 
-# Exact upstream anchors checked from yairm210/Unciv master, 2026-11-26.
+# Upstream source pinned to Unciv 5.0.3 (commit 4a3cae2). MapUnit anchor fixed 2026-11-27.
 EDITS={
  T:[('    @Readonly fun isCityCenter(): Boolean = isCityCenterInternal',
 '''    @Readonly fun isCityCenter(): Boolean = isCityCenterInternal
@@ -30,8 +30,8 @@ EDITS={
                 if (tile.hasMarineBridge() && tile.roadStatus == RoadStatus.None)
                     tile.setRoadStatus(RoadStatus.Road, civToActivateBroaderEffects)
                 improvementFieldHasChanged = true''')],
- U:[('        return tile.isWater\n    }\n    /** Whether this unit currently',
-     '        return tile.isWater && !tile.hasMarineBridge()\n    }\n    /** Whether this unit currently')],
+ U:[('    fun isEmbarkedAt(tile: Tile): Boolean {\n        if (!baseUnit.isLandUnit) return false\n        if (cache.canMoveOnWater) return false\n        return tile.isWater\n    }',
+     '    fun isEmbarkedAt(tile: Tile): Boolean {\n        if (!baseUnit.isLandUnit) return false\n        if (cache.canMoveOnWater) return false\n        return tile.isWater && !tile.hasMarineBridge()\n    }')],
  M:[('if (tile.isWater && unit.baseUnit.isLandUnit && !unit.cache.canMoveOnWater)',
      'if (tile.isWater && !tile.hasMarineBridge() && unit.baseUnit.isLandUnit && !unit.cache.canMoveOnWater)'),
     ('if (!(unit.baseUnit.isLandUnit && tile.isWater && !unit.cache.canMoveOnWater)',
