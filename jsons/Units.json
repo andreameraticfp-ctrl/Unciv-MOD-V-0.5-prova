@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Chiatta da ponte",
+    "unitType": "Civilian Water",
+    "cost": 45,
+    "movement": 3,
+    "strength": 0,
+    "requiredTech": "The Wheel",
+    "uniques": [
+      "Cannot enter ocean tiles <before discovering [Astronomy]>",
+      "Uncapturable",
+      "Can build [Ponte marino curva NE-E] improvements on tiles",
+      "Can build [Ponte marino raccordo NE-SE] improvements on tiles",
+      "Can build [Ponte marino diagonale NE-SO] improvements on tiles",
+      "Can build [Ponte marino raccordo NE-O] improvements on tiles",
+      "Can build [Ponte marino curva NO-NE] improvements on tiles",
+      "Can build [Ponte marino curva E-SE] improvements on tiles",
+      "Can build [Ponte marino raccordo E-SO] improvements on tiles",
+      "Can build [Ponte marino] improvements on tiles",
+      "Can build [Ponte marino raccordo E-NO] improvements on tiles",
+      "Can build [Ponte marino curva SE-SO] improvements on tiles",
+      "Can build [Ponte marino raccordo SE-O] improvements on tiles",
+      "Can build [Ponte marino diagonale NO-SE] improvements on tiles",
+      "Can build [Ponte marino curva SO-O] improvements on tiles",
+      "Can build [Ponte marino raccordo SO-NO] improvements on tiles",
+      "Can build [Ponte marino curva O-NO] improvements on tiles"
+    ]
+  }
+]

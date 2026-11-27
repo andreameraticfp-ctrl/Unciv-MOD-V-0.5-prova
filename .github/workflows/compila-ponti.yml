@@ -1,0 +1,61 @@
+name: Compila Unciv Ponti TEST (APK)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/compila-ponti.yml'
+      - 'engine/**'
+      - 'jsons/**'
+      - 'Images/**'
+      - 'game.atlas'
+      - 'game.png'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Scarica mod e script
+        uses: actions/checkout@v4
+      - name: Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
+      - name: Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Scarica sorgente Unciv 5.0.3 esatto
+        run: |
+          git init unciv-source
+          cd unciv-source
+          git remote add origin https://github.com/yairm210/Unciv.git
+          git fetch --depth 1 origin 4a3cae2f424e88216adcb3521f16ec38418d3bef
+          git checkout --detach FETCH_HEAD
+          git rev-parse HEAD
+      - name: Applica patch ponte marino e incorpora la mod
+        run: |
+          python3 engine/applica_patch.py unciv-source
+          python3 engine/prepara_build.py unciv-source
+      - name: Compila APK Android
+        working-directory: unciv-source
+        run: ./gradlew :android:assembleDebug --stacktrace --no-daemon
+      - name: Verifica APK generato
+        shell: bash
+        run: |
+          APK=$(find unciv-source/android/build/outputs/apk/debug -name '*.apk' -print -quit)
+          test -n "$APK" && test -s "$APK"
+          unzip -t "$APK" | tail -1
+          echo "APK presente: $APK"
+      - name: Consegna APK sperimentale
+        uses: actions/upload-artifact@v4
+        with:
+          name: Unciv-Ponti-ENGINE-v0.5-APK
+          path: unciv-source/android/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14

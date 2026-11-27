@@ -1,0 +1,431 @@
+[
+  {
+    "name": "Ponte marino",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da E a O. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Quartiere residenziale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere portuale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units",
+      "Can only be built on [Coastal] tiles"
+    ]
+  },
+  {
+    "name": "Quartiere industriale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere commerciale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere militare",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere religioso",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere culturale",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Quartiere scientifico",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": -1,
+    "uniques": [
+      "Unpillagable",
+      "Irremovable",
+      "Will not be replaced by automated units"
+    ]
+  },
+  {
+    "name": "Road",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": 4,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Costs [1] [Gold] per turn when in your territory"
+    ],
+    "shortcutKey": "R",
+    "civilopediaText": [
+      {
+        "text": "Reduces movement cost to ½ if the other tile also has a Road or Railroad"
+      },
+      {
+        "text": "Reduces movement cost to ⅓ with Machinery",
+        "link": "Technology/Machinery"
+      },
+      {
+        "text": "Requires Engineering to bridge rivers",
+        "link": "Technology/Engineering"
+      }
+    ]
+  },
+  {
+    "name": "Railroad",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": 4,
+    "techRequired": "Railroads",
+    "uniques": [
+      "Can be built outside your borders",
+      "Costs [2] [Gold] per turn when in your territory"
+    ],
+    "shortcutKey": "R",
+    "civilopediaText": [
+      {
+        "text": "Reduces movement cost to ⅒ if the other tile also has a Railroad"
+      },
+      {
+        "text": "Provides a +25% [Production] bonus to cities connected to the capital by Railroads"
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino diagonale NE-SO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da NE a SO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino diagonale NO-SE",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da SE a NO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva NE-E",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da NE a E. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva E-SE",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da E a SE. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva SE-SO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da SE a SO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva SO-O",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da SO a O. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva O-NO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da O a NO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino curva NO-NE",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da NE a NO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino raccordo NE-SE",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da NE a SE. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino raccordo NE-O",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da NE a O. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino raccordo E-SO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da E a SO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino raccordo E-NO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da E a NO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino raccordo SE-O",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da SE a O. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  },
+  {
+    "name": "Ponte marino raccordo SO-NO",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "The Wheel",
+    "uniques": [
+      "Can be built outside your borders",
+      "Unpillagable",
+      "Will not be replaced by automated units",
+      "Irremovable"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ponte su mare costiero da SO a NO. Richiede la versione personalizzata del motore di Unciv: su Unciv ufficiale non abilita il passaggio terrestre."
+      }
+    ]
+  }
+]

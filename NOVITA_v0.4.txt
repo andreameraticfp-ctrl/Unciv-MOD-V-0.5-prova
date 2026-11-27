@@ -1,0 +1,9 @@
+PONTI E DISTRETTI v0.4 TEST
+
+- Nuova pelle del PORTO; Porto +2 oro / +3 cibo; Commerciale +5 oro.
+- Tre raccordi rettilinei e sei curvi selezionabili dalla chiatta.
+- La grafica della chiatta rimane identica alla v0.3.
+- La visualizzazione automatica secondo i vicini non e' disponibile in JSON: scegliere la variante manualmente.
+- Citta' fondata su ponte: problema ancora irrisolto.
+- Strade sul ponte: sperimentale; rete stradale non garantita.
+- Salvare prima di aggiornare. Per il test, meglio una nuova partita.

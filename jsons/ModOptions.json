@@ -1,0 +1,7 @@
+{
+  "isBaseRuleset": false,
+  "constants": {
+    "cityExpandRange": 12,
+    "cityWorkRange": 12
+  }
+}

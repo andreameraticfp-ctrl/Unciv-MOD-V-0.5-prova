@@ -1,0 +1,2749 @@
+game.png
+size: 2048, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+BuildingIcons/Espansione 01 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 01 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 01 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 01 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 01 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 01 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 01 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 01 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 02 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 03 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 04 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 05 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 06 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 07 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 08 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 09 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 10 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 11 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 12 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 13 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 14 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 15 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 16 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 17 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 18 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 19 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 20 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 21 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 22 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 23 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 24 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 25 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 26 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 27 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 28 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 29 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 30 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 31 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 32 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 33 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 34 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 35 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 36 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 37 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 38 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 39 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+BuildingIcons/Espansione 40 - Scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino
+  rotate: false
+  xy: 303, 908
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino curva E-SE
+  rotate: false
+  xy: 933, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino curva NE-E
+  rotate: false
+  xy: 1034, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino curva NO-NE
+  rotate: false
+  xy: 1135, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino curva O-NO
+  rotate: false
+  xy: 1236, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino curva SE-SO
+  rotate: false
+  xy: 1337, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino curva SO-O
+  rotate: false
+  xy: 1438, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino diagonale NE-SO
+  rotate: false
+  xy: 1539, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino diagonale NO-SE
+  rotate: false
+  xy: 1640, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino raccordo E-NO
+  rotate: false
+  xy: 1741, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino raccordo E-SO
+  rotate: false
+  xy: 1842, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino raccordo NE-O
+  rotate: false
+  xy: 1943, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino raccordo NE-SE
+  rotate: false
+  xy: 0, 908
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino raccordo SE-O
+  rotate: false
+  xy: 101, 908
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ponte marino raccordo SO-NO
+  rotate: false
+  xy: 202, 908
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere commerciale
+  rotate: false
+  xy: 125, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere culturale
+  rotate: false
+  xy: 226, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere industriale
+  rotate: false
+  xy: 327, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere militare
+  rotate: false
+  xy: 428, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere portuale
+  rotate: false
+  xy: 529, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere religioso
+  rotate: false
+  xy: 630, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere residenziale
+  rotate: false
+  xy: 731, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Quartiere scientifico
+  rotate: false
+  xy: 832, 783
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino
+  rotate: false
+  xy: 0, 522
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino curva E-SE
+  rotate: false
+  xy: 0, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino curva NE-E
+  rotate: false
+  xy: 261, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino curva NO-NE
+  rotate: false
+  xy: 522, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino curva O-NO
+  rotate: false
+  xy: 783, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino curva SE-SO
+  rotate: false
+  xy: 1044, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino curva SO-O
+  rotate: false
+  xy: 1305, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino diagonale NE-SO
+  rotate: false
+  xy: 1566, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino diagonale NO-SE
+  rotate: false
+  xy: 0, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino raccordo E-NO
+  rotate: false
+  xy: 261, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino raccordo E-SO
+  rotate: false
+  xy: 522, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino raccordo NE-O
+  rotate: false
+  xy: 783, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino raccordo NE-SE
+  rotate: false
+  xy: 1044, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino raccordo SE-O
+  rotate: false
+  xy: 1305, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ponte marino raccordo SO-NO
+  rotate: false
+  xy: 1566, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere commerciale
+  rotate: false
+  xy: 635, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere culturale
+  rotate: false
+  xy: 820, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere industriale
+  rotate: false
+  xy: 1005, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere militare
+  rotate: false
+  xy: 1190, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere portuale
+  rotate: false
+  xy: 440, 522
+  size: 190, 169
+  orig: 190, 169
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere religioso
+  rotate: false
+  xy: 1375, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere residenziale
+  rotate: false
+  xy: 1560, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Quartiere scientifico
+  rotate: false
+  xy: 1745, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Chiatta da ponte
+  rotate: false
+  xy: 261, 522
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino
+  rotate: false
+  xy: 0, 522
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino curva E-SE
+  rotate: false
+  xy: 0, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino curva NE-E
+  rotate: false
+  xy: 261, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino curva NO-NE
+  rotate: false
+  xy: 522, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino curva O-NO
+  rotate: false
+  xy: 783, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino curva SE-SO
+  rotate: false
+  xy: 1044, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino curva SO-O
+  rotate: false
+  xy: 1305, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino diagonale NE-SO
+  rotate: false
+  xy: 1566, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino diagonale NO-SE
+  rotate: false
+  xy: 0, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino raccordo E-NO
+  rotate: false
+  xy: 261, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino raccordo E-SO
+  rotate: false
+  xy: 522, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino raccordo NE-O
+  rotate: false
+  xy: 783, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino raccordo NE-SE
+  rotate: false
+  xy: 1044, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino raccordo SE-O
+  rotate: false
+  xy: 1305, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ponte marino raccordo SO-NO
+  rotate: false
+  xy: 1566, 261
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere commerciale
+  rotate: false
+  xy: 635, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere culturale
+  rotate: false
+  xy: 820, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere industriale
+  rotate: false
+  xy: 1005, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere militare
+  rotate: false
+  xy: 1190, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere portuale
+  rotate: false
+  xy: 440, 522
+  size: 190, 169
+  orig: 190, 169
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere religioso
+  rotate: false
+  xy: 1375, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere residenziale
+  rotate: false
+  xy: 1560, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Quartiere scientifico
+  rotate: false
+  xy: 1745, 522
+  size: 180, 160
+  orig: 180, 160
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Chiatta da ponte
+  rotate: false
+  xy: 261, 522
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+UnitIcons/Chiatta da ponte
+  rotate: false
+  xy: 0, 783
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
